@@ -1,0 +1,23 @@
+.btn {
+    -fx-border-radion: 30;
+    -fx-border-color: #f0f0f0;
+    -fx-background-color: transparent;
+}
+
+.btn:hover{
+    -fx-background-color: #f0f0f0;
+    -fx-cursor: hand;
+}
+
+.table{
+    -fx-background-color: #ffffff;
+}
+
+.head {
+    -fx-background-color: #ffffff;
+    -fx-padding: 10;
+}
+
+.tab:selected {
+    -fx-background-color: #ffffff;
+}

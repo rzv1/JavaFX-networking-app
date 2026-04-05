@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="254.0" prefWidth="352.0" style="-fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="client.gui.LoginController">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" blendMode="SRC_ATOP" fill="#c0d6eb56" height="132.0" layoutX="36.0" layoutY="90.0" stroke="BLACK" strokeType="INSIDE" style="-fx-arc-height: 15; -fx-arc-width: 15; -fx-stroke-dash-array: 12;" width="288.0" />
+      <Label layoutX="59.0" layoutY="41.0" prefHeight="17.0" prefWidth="203.0" text="Swimming contest">
+         <font>
+            <Font name="Andale Mono" size="20.0" />
+         </font></Label>
+      <Label layoutX="62.0" layoutY="102.0" text="Username" />
+      <Label layoutX="63.0" layoutY="154.0" text="Password" />
+      <TextField fx:id="user" layoutX="62.0" layoutY="121.0">
+         <cursor>
+            <Cursor fx:constant="CROSSHAIR" />
+         </cursor></TextField>
+      <Button contentDisplay="TOP" defaultButton="true" layoutX="252.0" layoutY="175.0" mnemonicParsing="false" onAction="#loginClick" prefHeight="17.0" prefWidth="57.0" text="LOGIN" textFill="WHITE" />
+      <PasswordField fx:id="password" layoutX="62.0" layoutY="175.0">
+         <cursor>
+            <Cursor fx:constant="CROSSHAIR" />
+         </cursor></PasswordField>
+      <ImageView fitHeight="80.0" fitWidth="89.0" layoutX="252.0" layoutY="29.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Gemini_Generated_Image_17wlxy17wlxy17wl.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="CROSSHAIR" />
+         </cursor>
+      </ImageView>
+   </children>
+</AnchorPane>

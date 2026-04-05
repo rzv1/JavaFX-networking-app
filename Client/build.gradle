@@ -1,0 +1,39 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+
+group = 'JavaMP'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    // Source: https://mvnrepository.com/artifact/org.apache.logging.log4j/log4j-core
+    implementation 'org.apache.logging.log4j:log4j-core:3.0.0-beta3'
+    implementation 'org.xerial:sqlite-jdbc:3.45.1.0'
+
+    implementation project(':Model')
+    implementation project(':Networking')
+    implementation project(':Services')
+}
+
+application {
+    mainClass = 'client.StartJsonClient'
+}
+
+javafx {
+    version = "21"
+    modules = [ 'javafx.controls', 'javafx.fxml']
+}
+
+test {
+    useJUnitPlatform()
+}
