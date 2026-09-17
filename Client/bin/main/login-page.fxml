@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane minHeight="260.0" minWidth="550.0" prefHeight="300.0" prefWidth="800.0" style="-fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="client.gui.LoginController">
+   <children>
+      <VBox alignment="CENTER" maxWidth="380.0" spacing="15.0" style="-fx-padding: 20;">
+         <children>
+            <HBox alignment="CENTER" spacing="15.0">
+               <children>
+                  <Label text="Swimming contest">
+                     <font>
+                        <Font name="Andale Mono" size="20.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="70.0" fitWidth="70.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@Gemini_Generated_Image_17wlxy17wlxy17wl.png" />
+                     </image>
+                     <cursor>
+                        <Cursor fx:constant="CROSSHAIR" />
+                     </cursor>
+                  </ImageView>
+               </children>
+            </HBox>
+            <VBox spacing="10.0" style="-fx-background-color: #c0d6eb56; -fx-background-radius: 10; -fx-padding: 15; -fx-border-color: #000000; -fx-border-radius: 10; -fx-border-style: segments(12, 12);">
+               <children>
+                  <VBox spacing="5.0">
+                     <children>
+                        <Label text="Username" />
+                        <TextField fx:id="user">
+                           <cursor>
+                              <Cursor fx:constant="CROSSHAIR" />
+                           </cursor>
+                        </TextField>
+                     </children>
+                  </VBox>
+                  <VBox spacing="5.0">
+                     <children>
+                        <Label text="Password" />
+                        <HBox spacing="10.0">
+                           <children>
+                              <PasswordField fx:id="password" HBox.hgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="CROSSHAIR" />
+                                 </cursor>
+                              </PasswordField>
+                              <Button contentDisplay="TOP" defaultButton="true" mnemonicParsing="false" onAction="#loginClick" text="LOGIN" textFill="WHITE" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+</StackPane>

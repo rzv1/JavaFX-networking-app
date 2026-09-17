@@ -1,0 +1,5 @@
+package network.jsonprotocol.utils;
+
+public enum ResponseType {
+    OK, ERROR, GET_PARTICIPANTS, GET_PARTICIPANTS_BY_ID, SAVE_PARTICIPANT, UPDATE_PARTICIPANT, UPDATE_DATA, GET_RACES, GET_RACES_BY_ID
+}

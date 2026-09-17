@@ -1,5 +1,0 @@
-package network.jsonprotocol;
-
-public enum RequestType {
-    LOGIN, LOGOUT, GET_PARTICIPANTS, GET_PARTICIPANTS_BY_ID, SAVE_PARTICIPANT, UPDATE_PARTICIPANT, GET_RACES, GET_RACES_BY_ID
-}

@@ -16,6 +16,17 @@ dependencies {
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
+allprojects {
+    buildDir = file("${rootProject.projectDir}/build/${project.name}")
+    
+    apply plugin: 'java'
+    java {
+        toolchain {
+            languageVersion = JavaLanguageVersion.of(21)
+        }
+    }
+}
+
 test {
     useJUnitPlatform()
 }

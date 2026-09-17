@@ -1,15 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Configuration status="info">
+<Configuration status="error">
     <Appenders>
 
-        <File name="log" fileName="target/MPP_BD.log" append="true">
+        <File name="log" fileName="this-is-my-client.log" append="true">
             <PatternLayout pattern="%d{HH:mm} %-5level %class{36} %L %M - %msg%n"/>
-        </File>c
+        </File>
     </Appenders>
     <Loggers>
         <Root level="trace">
             <AppenderRef ref="log"/>
-            <AppenderRef ref="Console"/>
         </Root>
     </Loggers>
 </Configuration>
